@@ -21,21 +21,24 @@ export default defineNuxtConfig({
             ],
             link: [{rel: 'icon', type: 'image/x-icon', href: '/favicon.ico'}],
             script: [
-                {
-                    src: 'https://www.googletagmanager.com/gtag/js?id=G-7X3KPN3R02',
-                    async: true
-                },
-                {
-                    src: '/ga.js'
-                },
-                {
-                    src: 'https://challenges.cloudflare.com/turnstile/v0/api.js'
-                },
-                {
-                    src:'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8210373406341452',
-                    async: true,
-                    crossorigin: 'anonymous'
-                }
+                // Google Analytics - 已禁用
+                // {
+                //     src: 'https://www.googletagmanager.com/gtag/js?id=G-7X3KPN3R02',
+                //     async: true
+                // },
+                // {
+                //     src: '/ga.js'
+                // },
+                // Cloudflare Turnstile - 已禁用（验证码服务，如不需要可保持禁用）
+                // {
+                //     src: 'https://challenges.cloudflare.com/turnstile/v0/api.js'
+                // },
+                // Google Ads - 已禁用
+                // {
+                //     src:'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8210373406341452',
+                //     async: true,
+                //     crossorigin: 'anonymous'
+                // }
             ]
 
         }
